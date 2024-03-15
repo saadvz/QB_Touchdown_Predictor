@@ -1,21 +1,47 @@
-NFL Quarterback Touchdown Prediction Project
+# QB Touchdown Predictor
 
-Overview
-Welcome to the NFL Quarterback Touchdown Prediction Project! This project focuses on utilizing NFL play-by-play data to predict the number of touchdowns thrown by quarterbacks. The data is sourced from the nflverse-data repository, which provides detailed play-by-play information for NFL games.
+## Overview
+This project aims to predict the number of touchdowns by NFL quarterbacks using detailed play-by-play data. By analyzing this comprehensive dataset, we develop a machine learning model to forecast touchdown performance based on various game and player-specific variables.
 
-Project Goal
-The main goal of this project is to build a machine learning model that accurately predicts the number of touchdowns a quarterback will throw during an NFL game. By using a combination of specific in-game statistics, the project aims to uncover patterns and relationships that influence quarterback touchdown performance.
+## Data Source
+The data used for this project is sourced from the [nflverse data releases](https://github.com/nflverse/nflverse-data/releases/tag/pbp), which provides extensive play-by-play information on NFL games. This rich dataset includes various metrics that are critical for understanding the nuances of each play and player performance.
 
-Data Source
-The project relies on play-by-play data from the nflverse-data repository. This dataset contains comprehensive play-by-play records for NFL games, offering insights into every play, player involvement, game context, and more.
+## Getting Started
 
-Methodology
-Data Collection and Preprocessing: Play-by-play data is gathered from the nflverse-data repository and subjected to meticulous cleaning and preprocessing. The focus is on variables such as 'pass', 'complete_pass', 'interception', 'sack', 'yards_gained', and 'touchdown'.
+### Prerequisites
+Before running this project, ensure you have the following packages installed:
+- Pandas
+- Scikit-learn
+- Numpy
+- Matplotlib (for data visualization)
 
-Feature Selection and Filtering: Specific in-game statistics are chosen as features for touchdown prediction. The dataset is also filtered to include only quarterbacks who have played at least 15 games in a given season, ensuring a robust dataset for analysis.
+Installation can be done via pip:
+```bash
+pip install pandas scikit-learn numpy matplotlib
+```
 
-Model Training and Linear Regression: The project employs Linear Regression as the chosen algorithm for prediction. The algorithm learns relationships between the selected features and the number of touchdowns, enabling accurate predictions.
+### Installation
+Clone this repository to get started with the project.
+```bash
+git clone https://github.com/yourgithubusername/PredictingNFLTouchdowns.git
+```
 
-Model Evaluation and Visualization: The trained Linear Regression model's performance is evaluated using Mean Squared Error (MSE) and Root Mean Squared Error (RMSE). Jupyter Notebook displays are utilized to showcase the linear regression process and results.
+## Usage
+To run this project, navigate to the project directory and start Jupyter Notebook or JupyterLab:
+```bash
+jupyter notebook
+```
+or
+```bash
+jupyter lab
+```
+Open the `PredictingNFLTouchdowns.ipynb` notebook and run the cells sequentially to load the data, train the machine learning model, and see the predictions.
 
-Prediction and Insights: Once the model is ready, it can predict the number of touchdowns for quarterbacks in actual NFL games. These predictions provide valuable insights into the expected quarterback touchdown performance.
+## Machine Learning Model
+The project utilizes a machine learning model to predict quarterback touchdowns based on play-by-play data. The model is trained using Scikit-learn, a popular Python library for machine learning. Details on the model selection, training process, and evaluation metrics can be found within the notebook.
+
+## Contributing
+Contributions to this project are welcome. Please open an issue first to discuss your ideas or feedback.
+
+## License
+This project is open source and available under the [MIT License](LICENSE.md).
