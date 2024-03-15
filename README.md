@@ -23,7 +23,7 @@ pip install pandas scikit-learn numpy matplotlib
 ### Installation
 Clone this repository to get started with the project.
 ```bash
-git clone https://github.com/yourgithubusername/PredictingNFLTouchdowns.git
+git clone https://github.com/smk75/PredictingNFLTouchdowns.git
 ```
 
 ## Usage
